@@ -1,12 +1,14 @@
 
-name: Build New Isekai Earth APK
+name: 
+NewIsekaiEarth-Android-Source-JVM17-Fixed.zip
+
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'NewIsekaiEarth-Android-Source.zip'
-      - '.github/workflows/android.yml'
+      - 'NewIsekaiEarth-Android-Source-JVM17-Fixed.zip'
+      - '.unzip -o NewIsekaiEarth-Android-Source-JVM17-Fixed.zip'
 
 permissions:
   contents: read
